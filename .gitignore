@@ -1,0 +1,45 @@
+# 大型原始数据与模型权重（只登记路径与元数据，不入库）
+*.nc
+*.nc4
+*.grib
+*.grib2
+*.npz
+*.npy
+*.h5
+*.hdf5
+*.pkl
+*.pickle
+*.ckpt
+*.pt
+*.pth
+*.safetensors
+*.onnx
+*.zip
+*.7z
+*.rar
+*.tar
+*.gz
+
+# 凭据与本地配置（绝对禁止入库）
+.env
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+token*
+secrets*
+_*.json
+
+# 临时文件与 Office 锁文件
+*.tmp
+*.log
+~$*
+*.swp
+
+# 系统文件
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# 工作区元数据
+.workbuddy/

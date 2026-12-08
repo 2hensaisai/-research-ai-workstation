@@ -1,6 +1,6 @@
 # 文献卡片：Theor Appl Climatol (2011) 105:143–166
 
-> 元数据由 PDF 文本自动提取，DOI 待 Crossref 核实；AI 提炼内容待陈博士确认。
+> 深化版（2026-12-08 批量自动提取）。正文提炼自 PDF 全文（80142 字符）；"（文献结论）"为原文内容，"（AI 提炼，待陈博士确认）"为关联分析。本版为自动提取，建议人工复核后再作正式引用。
 
 ## 一、基本信息
 
@@ -16,55 +16,59 @@
 | 所属方向 | 方向一：天气系统智能识别与数值化表征 |
 | ima 分类 | 03_天气系统智能识别 |
 | 入库日期 | 2026-12-08 |
-| 核实状态 | 元数据待核实 |
+| 核实状态 | 正文已提取；DOI 沿用原卡片记录，未逐条 Crossref 复核 |
 
 ## 二、研究问题
 
-- In the framework of the COST733 Action “Harmonisation and Applications of Weather Types Classifications for European Regions” a new circulation type classification software (hereafter, referred to as cost733class software) is developed.
-- The cost733class software contains a variety of (European) classification methods and is flexible towards choice of domain of interest, input variables, time step, number of circulation types, sequencing and (weighted) target variables.
-- Firstly, the main characteristics of the CTCs in terms of circulation pattern frequencies are addressed using the baseline COST733 catalogue (cat 2.0), at present the latest product of the new cost733class software.
-## 三、数据
+- （文献结论，摘要）In the framework of the COST733 Action “Harmonisation and Applications of Weather Types Classifications for European Regions” a new circulation type classification software (hereafter, referred to as cost733class software) is developed. The cost733class software contains a variety of (European) classification
 
-| 项目 | 内容 |
-|---|---|
-| 数据源 | 待全文核实 |
-| 时段 | 待全文核实 |
-| 空间范围 | 待全文核实 |
-| 分辨率 | 待全文核实 |
-| 样本量 | 待全文核实 |
+## 三、数据与研究区域
 
+- （文献结论）show quite some overlap between the various circulation types, exhibiting a low discriminative power.
+- （文献结论）The within-class variability is large as well, what can be expected as all stations are taken into account.
+- （文献结论）This means that a target ozone concentration can occur under different circulation types.
+- （文献结论）Using only one station (or a cluster of stations located in a region with similar environmental characteristics) improves the results (not shown), as other (local) factors like, e.g. topography, local industrial emissions etc. also favour ozone An introduction to the cost733class software 153 formation (Schneider 2003; Derwent 2008).
+- （文献结论）Nevertheless, some CTCs indicate a more pronounced clustering with one (or a few) classes with high ozone concentrations and low within-type standard deviations (e.g.
+- （文献结论）In order to gain insight in the spatial sea level pressure characteristics of the circulation types, composite patterns are shown for the circulation type of each CTC that contains the largest number of stations having a maximum 8 hourly mean ozone concentration ≥ 120 μg/m3 on a specific day.
 
-## 四、方法
+## 四、方法与关键结果
 
-- This work introduces the capabilities of the cost733class software in which the resulting circulation types (CTs) from various circulation type classifications (CTCs) are applied on observed summer surface ozone concentrations in Central Europe.
-- All results exploit a physical interpretation by adapting the environment-to-circulation approach, providing more detailed information on specific synoptic conditions prevailing on days with high surface ozone concentrations.
-- It this respect, the results presented here can provide a basic user support for the cost733class software and the development of a more user- or application-specific CTC approach.
-## 五、创新点
+- （文献结论）Similar as in Section 3, the Brier skill score is presented averaged over all stations and for each algorithm and domain respectively (Fig. 9).
+- （文献结论）Most methods show a change which is significantly outside the 95% confidence interval of the baseline BSS provided by the nonparametric bootstrap resampling with replacement.
+- （文献结论）Some methods tend to explain the observed surface ozone probabilities better when compiled over a larger geographical area (e.g.
+- （文献结论）Others have a tendency of performing worse with increasing domain size e.g.
+- （文献结论）The latter all belong to the optimization group using the same way of optimization, with only some differences in the starting partition and the data-preprocessing.
+- （文献结论）All members of the threshold and PCA-based CTCs show a significant increase in BSS performance for larger domain sizes.
 
-（待全文核实）
-## 六、局限性
+## 五、创新点（文献结论）
 
-（待全文核实）
+- （文献结论）Generally, synoptic climatology is the scientific field that relates the larger-scale atmospheric conditions to a broad range of local-scale environmental elements (Barry and Perry 1973).
+- （文献结论）A first extensive description of this field of research and its developments is given by Yarnal et al. (2001).
+- （文献结论）Nevertheless, this paper provided only limited information on the classification of circulation types.
 
+## 六、局限性与不确定来源（文献结论）
+
+- （原文未设独立局限性章节；相关不确定来源需人工核读讨论部分）
 
 ## 七、可借鉴点（与本人研究关联）
 
 | 关联方向 | 可借鉴内容 | 具体用途 |
 |---|---|---|
-| 方向一 | 待陈博士确认 | 待陈博士确认 |
+| 方向一（天气系统识别） | 天气系统客观识别/分型方法 | 与天气指纹、500 hPa 槽脊/地面高低压识别对照，检验可迁移性 |
+| 方向二（污染特征与驱动） | 污染驱动因子/源解析与模型解释方法 | 作为 O₃/PM₂.₅ 驱动机制与 SHAP 解释的参照方法 |
 
+> （以上为 AI 关键词匹配生成的关联建议，待陈博士确认）
 
-## 八、原文关键证据（摘要）
+## 八、原文关键证据
 
-In the framework of the COST733 Action “Harmonisation and Applications of Weather Types Classifications for European Regions” a new circulation type classification software (hereafter, referred to as cost733class software) is developed. The cost733class software contains a variety of (European) classification methods and is flexible towards choice of domain of interest, input variables, time step, number of circulation types, sequencing and (weighted) target variables. This work introduces the capabilities of the cost733class software in which the resulting circulation types (CTs) from various circulation type classifications (CTCs) are applied on observed summer surface ozone concentrations in Central Europe. Firstly, the main characteristics of the CTCs in terms of circulation pattern frequencies are addressed using the baseline COST733 catalogue (cat 2.0), at present the latest product of the new cost733class software. In a second step, the probabilistic Brier skill score is used to quantify the M. Demuzere (B) Earth and Environmental Sciences, Katholieke Universiteit Leuven (K.U.Leuven), Celestijnenlaan 200E, 3001 Heverlee (Leuven), Belgium e-mail: matthias.demuzere@ees.kuleuven.be P. Kassomenos Department of Physics, Laboratory of Meteorology, University of Ioannina, 45110 Ioannina, Greece A. Philipp Institute of Geography, Physical Geography and Quantitative Methods, University of Augsburg, 8 Universitätsstr. 10, 86135 Augsburg, Germany explanatory power of all classifications in terms of the maximum 8 hourly mean ozone concentrations exceeding the 120-μg/m3 threshold; this was based on ozone concentrations from 130 Central European measurement stations. Averaged evaluation results over all stations indicate generally higher performance of CTCs with a higher number of types. Within the subset of methodologies with a similar number of types, the results suggest that the use of CTCs based on optimisation algorithms are performing slightly better than those which are based on other algorithms (predefined thresholds, principal component analysis and leader algorithms). The results are further elaborated by exploring additional capabilities of the cost733class software. Sensitivity experiments are performed using different domain sizes, input variables, seasonally based classifications and multiple-day sequencing. As an illustration, CTCs which are also conditioned towards temperature with various weights are derived and tested similarly. All results exploit a physical interpretation by adapting the environment-to-circulation approach, providing more detailed information on specific synoptic conditions prevailing on days with high surface ozone concentrations. This research does not intend to bring forward a favourite classification methodology or construct a statistical ozone forecasting tool but should be seen as an introduction to the possibilities of the cost733class software. It this respect, the results presented here can provide a basic user support for the cost733class software and the development of a more user- or application-specific CTC approach. Keywords Circulation type classifications · Brier skill score · COST733 · cost733class software · Surface ozone concentration 144 M. Demuzere et al.
+- （文献结论，摘要）"...In the framework of the COST733 Action “Harmonisation and Applications of Weather Types Classifications for European Regions” a new circulation type classification software (hereafter, referred to as cost733class software) is developed. The cost733class software contains a variety of (European) classification..."
+
 ## 九、待验证假设与个人观点
 
-- AI 推测（待验证）：无
-- 本人观点：无记录
-
+- （AI 推测，待验证）方法与数据能否迁移到本人研究，需小样本验证。
 
 ## 十、处理记录
 
 | 日期 | 操作 | 结果 |
 |---|---|---|
-| 2026-12-08 | 批量提取 + 卡片生成 | 成功 |
+| 2026-12-08 | PDF 全文提取 + 正文关键内容深化（覆盖骨架卡片） | 成功（自动提取版） |
